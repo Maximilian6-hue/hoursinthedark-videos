@@ -1,0 +1,52 @@
+{
+ "lines": [
+  "What if every billionaire split their money with everyone on Earth?",
+  "You'd wake up with two thousand, four hundred and twenty-two dollars. Once.",
+  "Here's the math. About thirty-four hundred billionaires, twenty trillion dollars, divided by eight billion people.",
+  "But that money isn't cash. It's shares, buildings and companies. So they all have to sell, on the same day.",
+  "And when everyone sells, prices crash. If they fall by half, so does your payment.",
+  "Then eight billion people go shopping at once. Same stores. Same shelves. So prices go up.",
+  "Now change one thing. You get nothing. I get nothing. It only goes to people in extreme poverty.",
+  "That's over twenty-four thousand dollars each. At three dollars a day, that's twenty-two years.",
+  "Split with everyone, it's a good weekend. Aimed, it's a different planet.",
+  "So, which button would you press?"
+ ],
+ "pops": [
+  [
+   1,
+   2.6
+  ],
+  [
+   2,
+   5.9
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   2.9
+  ],
+  [
+   6,
+   4.2
+  ],
+  [
+   7,
+   0.3
+  ],
+  [
+   7,
+   4.6
+  ],
+  [
+   9,
+   0.1
+  ],
+  [
+   9,
+   0.5
+  ]
+ ]
+}
