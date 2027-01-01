@@ -9,6 +9,8 @@ This repository is public: no view counts, revenue, comments, account details or
 - Look in `notes/videos.json` and in the channel's videos: if today's Short is already uploaded or scheduled, stop. Never upload twice. The Windsor plan allows ONE upload a day (resets at midnight Pacific, 9:00 in Berlin), so nothing may be uploaded as a test.
 - If `notes/videos.json` has a finished Short without `video_id` and its status does not say that it is online, upload that one today (after checking the channel for its title, the owner may have uploaded it by hand) and build no new one for today. Then write its `video_id` and take the status out. If an upload's outcome is unclear, check the Windsor action history before trying again.
 
+**ON HOLD since January 1, 2027, evening: the owner dropped the format below and is choosing a new one. Until this line is gone, build and upload nothing; report that a choice is still open.**
+
 ## The format: "3 rules. One is a lie." (owner's choice, January 1, 2027, design approved)
 Every video stands alone: a new place, a new well-known opponent, a real ending in the same video. No sequels, no "part 2", no cliffhanger to another video, no knowledge needed.
 - "You" get a job for one night (guard, hotel porter, cleaner ...) and three rules. One is a lie.
