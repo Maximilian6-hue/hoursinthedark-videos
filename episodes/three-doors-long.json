@@ -1,0 +1,146 @@
+{
+ "mood": "dark",
+ "speed": 1.1,
+ "gap": 0.24,
+ "tail": 1.0,
+ "heart": [
+  8,
+  9
+ ],
+ "pause": {
+  "8": 2.7
+ },
+ "lines": [
+  "You wake up in a locked room. Three doors. Two of them kill you.",
+  "On the floor, there's a note. Pick one door. No second chance.",
+  "Door one. You press your ear against the wood. Something is breathing. You look through the keyhole. And a red eye looks back.",
+  "It's Dracula. Four hundred years old. And he hasn't had breakfast.",
+  "Door two. Water drips out from under it. You knock. Silence.",
+  "Behind it waits a great white shark. Three hundred teeth. The sign says, last fed three years ago.",
+  "Door three. Smoke crawls out of the keyhole. You touch the handle, and it burns your fingers.",
+  "The whole room is on fire. Hot enough to melt your shoes.",
+  "So, which door do you take? Three seconds.",
+  "Door one? You run. But Dracula is faster. One bite, and it's over.",
+  "Door three? You make it two steps. Then you're toast.",
+  "So it has to be door two. You turn the handle. You close your eyes. And you step inside.",
+  "Nothing happens. Because no shark survives three years without food.",
+  "And right behind it is the exit. The sign told you everything. Did you read it?"
+ ],
+ "fx": [
+  [
+   0,
+   0,
+   "boom"
+  ],
+  [
+   0,
+   2.2,
+   "click"
+  ],
+  [
+   2,
+   0,
+   "pop"
+  ],
+  [
+   2,
+   5.6,
+   "boom"
+  ],
+  [
+   3,
+   0.1,
+   "slam"
+  ],
+  [
+   4,
+   0,
+   "pop"
+  ],
+  [
+   4,
+   3.0,
+   "step"
+  ],
+  [
+   4,
+   3.25,
+   "step"
+  ],
+  [
+   4,
+   3.5,
+   "step"
+  ],
+  [
+   5,
+   0.9,
+   "boom"
+  ],
+  [
+   6,
+   0,
+   "pop"
+  ],
+  [
+   6,
+   4.3,
+   "zap"
+  ],
+  [
+   7,
+   0,
+   "slam"
+  ],
+  [
+   8,
+   0,
+   "boom"
+  ],
+  [
+   9,
+   0.9,
+   "whoosh"
+  ],
+  [
+   9,
+   2.0,
+   "whoosh"
+  ],
+  [
+   9,
+   2.9,
+   "boom"
+  ],
+  [
+   10,
+   0.7,
+   "slam"
+  ],
+  [
+   10,
+   2.3,
+   "boom"
+  ],
+  [
+   11,
+   2.2,
+   "click"
+  ],
+  [
+   11,
+   4.6,
+   "whoosh"
+  ],
+  [
+   12,
+   0.8,
+   "pop"
+  ],
+  [
+   13,
+   0.9,
+   "ding"
+  ]
+ ]
+}
