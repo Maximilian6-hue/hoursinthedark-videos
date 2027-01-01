@@ -1,7 +1,7 @@
 """Voice + music + sound effects -> .work/short/assets/mix.wav (61 s).
 usage: .work/venv/bin/python tools/audio.py script.json
 script.json: {"lines": ["sentence(s) of scene 0", ...], "pops": [[scene, seconds_after_scene_start], ...]}
-Also writes .work/short/transcript.srt. Prints the scene start times for ST in index.html. Fails if the voice does not fit into 61 s."""
+Also writes .work/short/transcript.srt. Writes .work/timing.json for studio/engine.html. Fails if the voice does not fit into 61 s."""
 import json, os, sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, lfilter
@@ -69,6 +69,7 @@ sf.write(f'{W}/short/assets/mix.wav', np.clip(v + mu + fx, -.98, .98), R)
 def ts(x): return f'00:{int(x//60):02d}:{int(x%60):02d},{int(x%1*1000):03d}'
 with open(f'{W}/short/transcript.srt', 'w') as f:
     for i, l in enumerate(L): f.write(f'{i+1}\n{ts(st[i])} --> {ts(st[i] + len(clips[i]) / R)}\n{l}\n\n')
+json.dump({'ST': st, 'DU': [round(len(c) / R, 3) for c in clips], 'lines': L}, open(f'{W}/timing.json', 'w'))
 print(f'const ST={json.dumps(st)};')
 print('const DU=' + json.dumps([round(len(c) / R, 2) for c in clips]) + ';')
 print('scene lengths', [round(y - x, 2) for x, y in zip(st, st[1:] + [D])])

@@ -8,16 +8,15 @@ This repository is public: no view counts, revenue, comments, account details or
 - `git pull`, then `bash tools/setup.sh`. Copy `notes/channel.md`, `notes/voice.md` and `notes/retention-notes.md` (if there) to `~/.claude/youtube/`.
 - Look in `notes/videos.json` and in the channel's videos: if today's Short is already uploaded or scheduled, stop. Never upload twice. If an upload's outcome is unclear, check the Windsor action history before trying again.
 
-## The series: Night Shift in the Villain Prison (owner's choice, January 1, 2027)
-"You" are the new night guard in a prison for supervillains. One cell per episode, a new prisoner with one strange power, three rules, one of them is a lie.
-- Arc: hook with the cell and a contradiction (first frame already shows it) -> the three rules, each with its own picture -> something goes wrong, tension rises -> the viewer works out which rule is the lie, by a clue shown earlier -> escape -> cliffhanger that names the next cell. Now and then leave the lie open and ask for it in the comments.
-- Continuity: `notes/series.md`. Read it before writing, add to it afterwards. Keep the promise of the last cliffhanger.
-- Vary it: another kind of power, another place in the prison, another structure of the twist, another accent colour. Mass-made look-alikes lose monetisation and viewers.
+## The format: "3 rules. One is a lie." (owner's choice, January 1, 2027, design approved)
+Every video stands alone: a new place, a new well-known opponent, a real ending in the same video. No sequels, no "part 2", no cliffhanger to another video, no knowledge needed.
+- "You" get a job for one night (guard, hotel porter, cleaner ...) and three rules. One is a lie.
+- Arc: hook with the contradiction, first frame already shows the opponent -> three rules, each with its own scene -> it goes wrong, tension rises -> a clue the viewer could have seen gives the lie away -> showdown -> ending. Best: the last line runs back into the first one, so the Short loops.
+- Opponents and heroes people know, but only public-domain ones as figures: myths, fairy tales, old novels (author dead for more than 70 years). Examples in `notes/ideas.md`. Check by web search. Design them ourselves, never after a film, series, game or comic version.
+- Marvel, DC, Disney and other protected characters are never shown, and not in title, tags or thumbnail. A short spoken mention is fine ("Even Batman can't find him"), at most one per video.
+- Vary place, light and colours, opponent, kind of lie and the showdown. Mass-made look-alikes lose monetisation and viewers.
 - General audience from about 13 up, `made_for_kids` false. Spooky and funny, no blood, no gore, no dangerous stunts to copy.
-- Only our own characters. Check every villain's name by web search: no Marvel, DC, Disney or series names, logos, clips, look-alikes, also not in title or tags.
-- It is fiction: no sources needed, but a real fact must be right.
-- Look: 3D cartoon with ink outlines, `looks/toon/`. The owner wants to see and approve the design BEFORE the first prison video. **Not approved yet: until this line says approved, build and upload no prison video; report that and stop.** Backup look: `looks/realistic/`. Captions stay. Category 24, sound mood "dark" in script.json.
-- Title pattern to vary: what is wrong with the cell. Series hashtag not needed; exactly 5 hashtags.
+- Real moving film, never a slide show: figures, camera and light move in every second. A new shot or action every 2 to 3 s.
 
 ## 1. Analyse first (yt-stats, yt-retention, yt-reply)
 - Windsor connector `youtube`. Last 28 days per video: views, engaged_views, average_view_percentage, likes, comments, shares, subscribers_gained. Compare with the days before.
@@ -34,10 +33,11 @@ This repository is public: no view counts, revenue, comments, account details or
 - Ten titles, run `titlecheck.py`, take the best. Short description, exactly 5 hashtags.
 
 ## 4. Build
-- Write `.work/script.json` and `.work/short/index.html`. `looks/toon/` shows the look and the helpers: design new pictures for every topic, do not just swap the words. Glow, few words on screen, a new visual beat every 2 to 3 s. Keep text and action between y 290 and 1450 and x 110 to 950, clear of YouTube's buttons. The first frame must already show the hook.
-- `.work/venv/bin/python tools/audio.py .work/script.json`, put the printed `ST` into the page.
-- `node tools/shots.cjs <times>` with at least 14 times and look at `.work/sheet.png`; run `npx hyperframes@0.10.85 check`. Fix overlaps, cut-off text, wrong numbers.
-- `bash tools/render.sh <slug>`. Must be 1080x1920 and 61 s. Look at frames of the finished file too.
+- `episodes/<slug>.json`: 10 lines, sound effects (see `tools/audio.py`, mood "dark"). Run `.work/venv/bin/python tools/audio.py episodes/<slug>.json`; it writes `.work/timing.json`.
+- `episodes/<slug>.js`: exports `scenes(P)`, one entry per line with `build()` and `frame(r, seconds, t, hud)` returning `{S, C, fish, vg, flash, hud}`. `episodes/invisible-man.js` is the model. `wordTime(line, 'WORD')` gives the moment of a word (a word at second 0 gives 0). Captions come by themselves at y 1390: keep faces and writing out of there; labels at y 250 to 330.
+- `studio/toon.js`: figures (`person`, with look, mouth, pose), hands, torch, prison, lights. Build the new opponent and the new place there or in the episode, same ink outlines and toon colours. New figures must look at least as good as the guard and the Invisible Man.
+- `node studio/render.cjs <slug> sheet <times>` with 20 to 35 times, look at `.work/sheet.png`, fix overlaps, cut-off text, figures outside the picture.
+- `bash tools/render.sh <slug>` in the background. Must be 1080x1920 and 61 s. Look at frames of the finished file too.
 
 ## 5. Publish
 - Commit the Short and notes, push to `main`, check that the raw.githubusercontent.com link of that commit downloads in full.
