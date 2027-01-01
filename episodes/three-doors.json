@@ -1,0 +1,94 @@
+{
+ "mood": "dark",
+ "speed": 1.1,
+ "heart": [
+  4,
+  5
+ ],
+ "lines": [
+  "Three doors. Two of them kill you. Which one do you pick?",
+  "Door one. Dracula. And he's wide awake.",
+  "Door two. A shark that hasn't eaten in three years.",
+  "Door three. A room full of fire.",
+  "Pick one now! Three seconds.",
+  "Door one? He bites. Door three? You're toast.",
+  "Door two is safe. Three years without food? That shark is long dead.",
+  "Did you get it right? Be honest."
+ ],
+ "fx": [
+  [
+   0,
+   0,
+   "boom"
+  ],
+  [
+   1,
+   0.5,
+   "slam"
+  ],
+  [
+   1,
+   0.9,
+   "boom"
+  ],
+  [
+   2,
+   0.5,
+   "slam"
+  ],
+  [
+   3,
+   0.5,
+   "slam"
+  ],
+  [
+   5,
+   0.9,
+   "slam"
+  ],
+  [
+   5,
+   2.4,
+   "boom"
+  ],
+  [
+   6,
+   0.6,
+   "ding"
+  ],
+  [
+   6,
+   3.4,
+   "pop"
+  ],
+  [
+   7,
+   0,
+   "pop"
+  ],
+  [
+   4,
+   0,
+   "boom"
+  ],
+  [
+   4,
+   1.9,
+   "tick"
+  ],
+  [
+   4,
+   2.8,
+   "tick"
+  ],
+  [
+   4,
+   3.7,
+   "tick"
+  ]
+ ],
+ "tail": 0.7,
+ "pause": {
+  "4": 2.7
+ }
+}

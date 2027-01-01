@@ -1,0 +1,76 @@
+{
+ "mood": "dark",
+ "speed": 1.1,
+ "lines": [
+  "Dracula got a normal job. He's your dentist.",
+  "Open wide, he says. That was your first mistake.",
+  "You look in the mirror. Nobody is holding the drill.",
+  "He smiles. What beautiful teeth. And what a beautiful neck.",
+  "Luckily, you had garlic bread for lunch. So you breathe on him.",
+  "He screams, turns into a bat, and quits.",
+  "Then your new dentist walks in. Why is her hair moving?"
+ ],
+ "fx": [
+  [
+   0,
+   0,
+   "boom"
+  ],
+  [
+   0,
+   1.6,
+   "pop"
+  ],
+  [
+   1,
+   1.2,
+   "drill"
+  ],
+  [
+   2,
+   0.6,
+   "drill"
+  ],
+  [
+   2,
+   1.7,
+   "boom"
+  ],
+  [
+   3,
+   2.0,
+   "boom"
+  ],
+  [
+   4,
+   2.6,
+   "whoosh"
+  ],
+  [
+   5,
+   0,
+   "static"
+  ],
+  [
+   5,
+   1,
+   "pop"
+  ],
+  [
+   5,
+   1.6,
+   "whoosh"
+  ],
+  [
+   6,
+   0,
+   "click"
+  ],
+  [
+   6,
+   2,
+   "boom"
+  ]
+ ],
+ "tail": 1.2
+}

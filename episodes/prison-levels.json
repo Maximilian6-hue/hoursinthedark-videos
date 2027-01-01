@@ -1,0 +1,98 @@
+{
+ "mood": "action",
+ "bpm": 124,
+ "speed": 1.1,
+ "lines": [
+  "Escape this prison. Five levels. Nobody has ever beaten level five.",
+  "Level one. A sleeping guard. Easy.",
+  "Level two. Lasers. Touch one, and you're toast.",
+  "Level three. Somebody stole the floor.",
+  "Level four. Dracula guards the door. And he skipped dinner.",
+  "Level five. One red button. Do not press.",
+  "So, you press it.",
+  "Welcome back to level one."
+ ],
+ "fx": [
+  [
+   0,
+   0,
+   "boom"
+  ],
+  [
+   1,
+   0,
+   "pop"
+  ],
+  [
+   2,
+   0,
+   "pop"
+  ],
+  [
+   2,
+   0.8,
+   "zap"
+  ],
+  [
+   2,
+   2,
+   "zap"
+  ],
+  [
+   3,
+   0,
+   "pop"
+  ],
+  [
+   3,
+   1,
+   "whoosh"
+  ],
+  [
+   3,
+   1.7,
+   "whoosh"
+  ],
+  [
+   4,
+   0,
+   "pop"
+  ],
+  [
+   4,
+   1,
+   "boom"
+  ],
+  [
+   4,
+   2.6,
+   "whoosh"
+  ],
+  [
+   5,
+   0,
+   "pop"
+  ],
+  [
+   5,
+   1.2,
+   "ding"
+  ],
+  [
+   6,
+   0.75,
+   "click"
+  ],
+  [
+   6,
+   0.85,
+   "boom"
+  ],
+  [
+   7,
+   0,
+   "whoosh"
+  ]
+ ],
+ "tail": 0.9
+}
