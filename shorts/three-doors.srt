@@ -1,0 +1,32 @@
+1
+00:00:00,250 --> 00:00:03,332
+Three doors. Two of them kill you. Which one do you pick?
+
+2
+00:00:03,552 --> 00:00:06,120
+Door one. Dracula. And he's wide awake.
+
+3
+00:00:06,341 --> 00:00:09,262
+Door two. A shark that hasn't eaten in three years.
+
+4
+00:00:09,481 --> 00:00:11,482
+Door three. A room full of fire.
+
+5
+00:00:11,702 --> 00:00:13,324
+Pick one now! Three seconds.
+
+6
+00:00:16,245 --> 00:00:18,654
+Door one? He bites. Door three? You're toast.
+
+7
+00:00:18,873 --> 00:00:23,197
+Door two is safe. Three years without food? That shark is long dead.
+
+8
+00:00:23,417 --> 00:00:25,042
+Did you get it right? Be honest.
+
