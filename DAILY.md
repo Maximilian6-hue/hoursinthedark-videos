@@ -8,14 +8,10 @@ This repository is public: no view counts, revenue, comments, account details or
 - `git pull`, then `bash tools/setup.sh`. Copy `notes/channel.md`, `notes/voice.md` and `notes/retention-notes.md` (if there) to `~/.claude/youtube/`.
 - Look in `notes/videos.json` and in the channel's videos: if today's Short is already uploaded or scheduled, stop. Never upload twice. If an upload's outcome is unclear, check the Windsor action history before trying again.
 
-## Format (owner's wish, January 1, 2027)
-Lead format: **"What if you were born ..."**: superhero and fantasy worlds, colourful, fast, easy to follow, exciting. The viewer is the hero ("you").
-- Aimed at a general audience from about 13 up, fine for everyone to see. Not made for small children, so `made_for_kids` stays false. If a video clearly is for small children, it has to be true by law: then ask the owner first.
-- Only our own heroes, costumes, worlds and names. No Marvel, Disney or series characters, logos, names in title or tags, film clips, film music or look-alikes.
-- No dangerous stunts to copy, no gore.
-- Use real science for the consequences ("what would your body need to run that fast?") and check it. Say clearly what is made up.
-- Look: dark background, glow, one or two strong colours per video, the same rounded figure as hero with cape and mask. Bigger movement than in the money Shorts, a new picture every 1.5 to 2.5 s.
-- Every fourth Short is a money "what if" in greyscale, as a comparison. After about 12 Shorts compare both on average_view_percentage and engaged_views and tell the owner which to keep.
+## Format: not decided yet (January 1, 2027)
+The owner wants a new theme that does not exist yet and is choosing it. "What if you were born ..." is dropped: many channels do it.
+Until the theme is written down here, make a money "what if" from `notes/ideas.md` in greyscale.
+Always: general audience from about 13 up, `made_for_kids` false; only our own characters, no Marvel, Disney or series figures, names, logos or clips; no dangerous stunts to copy.
 
 ## 1. Analyse first (yt-stats, yt-retention, yt-reply)
 - Windsor connector `youtube`. Last 28 days per video: views, engaged_views, average_view_percentage, likes, comments, shares, subscribers_gained. Compare with the days before.
