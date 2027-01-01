@@ -8,6 +8,15 @@ This repository is public: no view counts, revenue, comments, account details or
 - `git pull`, then `bash tools/setup.sh`. Copy `notes/channel.md`, `notes/voice.md` and `notes/retention-notes.md` (if there) to `~/.claude/youtube/`.
 - Look in `notes/videos.json` and in the channel's videos: if today's Short is already uploaded or scheduled, stop. Never upload twice. If an upload's outcome is unclear, check the Windsor action history before trying again.
 
+## Format (owner's wish, January 1, 2027)
+Lead format: **"What if you were born ..."**: superhero and fantasy worlds, colourful, fast, easy to follow, exciting. The viewer is the hero ("you").
+- Aimed at a general audience from about 13 up, fine for everyone to see. Not made for small children, so `made_for_kids` stays false. If a video clearly is for small children, it has to be true by law: then ask the owner first.
+- Only our own heroes, costumes, worlds and names. No Marvel, Disney or series characters, logos, names in title or tags, film clips, film music or look-alikes.
+- No dangerous stunts to copy, no gore.
+- Use real science for the consequences ("what would your body need to run that fast?") and check it. Say clearly what is made up.
+- Look: dark background, glow, one or two strong colours per video, the same rounded figure as hero with cape and mask. Bigger movement than in the money Shorts, a new picture every 1.5 to 2.5 s.
+- Every fourth Short is a money "what if" in greyscale, as a comparison. After about 12 Shorts compare both on average_view_percentage and engaged_views and tell the owner which to keep.
+
 ## 1. Analyse first (yt-stats, yt-retention, yt-reply)
 - Windsor connector `youtube`. Last 28 days per video: views, engaged_views, average_view_percentage, likes, comments, shares, subscribers_gained. Compare with the days before.
 - For each of the last 7 videos: `elapsed_video_time_ratio` and `audience_watch_ratio`, filtered to that video. Turn ratio x 61 s into `m:ss NN%` lines, then `retention.py drops curve.txt --srt shorts/<slug>.srt`. Name why people left in plain words and save it with `retention.py note`. Copy the notes back to `notes/retention-notes.md`.
@@ -23,7 +32,7 @@ This repository is public: no view counts, revenue, comments, account details or
 - Ten titles, run `titlecheck.py`, take the best. Short description, sources, exactly 5 hashtags.
 
 ## 4. Build
-- Write `.work/script.json` and `.work/short/index.html`. `template/index.html` shows the look and the helpers: design new pictures for every topic, do not just swap the words. Pure greyscale, glow, few words on screen, a new visual beat every 2 to 3 s. Keep the `scale(.84)` wrapper: it holds everything clear of YouTube's buttons. The first frame must already show the hook.
+- Write `.work/script.json` and `.work/short/index.html`. `template/index.html` shows the look and the helpers: design new pictures for every topic, do not just swap the words. Glow, few words on screen, a new visual beat every 2 to 3 s. Keep the `scale(.84)` wrapper: it holds everything clear of YouTube's buttons. The first frame must already show the hook.
 - `.work/venv/bin/python tools/audio.py .work/script.json`, put the printed `ST` into the page.
 - `node tools/shots.cjs <times>` with at least 14 times and look at `.work/sheet.png`; run `npx hyperframes@0.10.85 check`. Fix overlaps, cut-off text, wrong numbers.
 - `bash tools/render.sh <slug>`. Must be 1080x1920 and 61 s. Look at frames of the finished file too.

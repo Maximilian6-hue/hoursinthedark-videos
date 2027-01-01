@@ -1,5 +1,15 @@
 # Idea queue (tick off when used; add new ones from comments and outliers)
 
+## Born as ... (lead format)
+- [ ] What If You Were Born With Super Speed?
+- [ ] What If You Were Born Invisible?
+- [ ] What If You Were Born the Villain?
+- [ ] What If You Were Born With Every Superpower?
+- [ ] What If You Were Born on a Planet of Giants?
+- [ ] What If You Were Born Able to Stop Time?
+- [ ] What If You Were Born the Only Human Without Powers?
+
+## Money (every fourth Short)
 - [x] What If Billionaires Split Their Money With Everyone?
 - [ ] What If Everyone Became a Millionaire Overnight?
 - [ ] What If You Had to Spend $1 Billion in 24 Hours?
