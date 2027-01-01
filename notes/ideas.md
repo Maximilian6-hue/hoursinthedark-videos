@@ -1,13 +1,14 @@
-# Idea queue (tick off when used; add new ones from comments and outliers)
+# Idea queue (tick off when used; add wishes from the comments)
 
-## Money
-- [x] What If Billionaires Split Their Money With Everyone?
-- [ ] What If Everyone Became a Millionaire Overnight?
-- [ ] What If You Had to Spend $1 Billion in 24 Hours?
-- [ ] What If Cash Vanished Tonight?
-- [ ] Why Banks Want You to Pay the Minimum
-- [ ] What If All Debt Disappeared Tomorrow?
-- [ ] How Long Would $1 Billion Actually Last?
-- [ ] Why Lottery Winners Lose Everything (check the myth first)
-- [ ] What If You Invested $1 Every Day for 50 Years?
-- [ ] The $100 Mistake That Costs You $1 Million
+- [x] Cell 7: the prisoner nobody can see
+- [ ] Cell 8: open since midnight, and the prisoner is still sitting inside. Why?
+- [ ] The prisoner who copies whoever looks at him. Which guard is you?
+- [ ] The prisoner who is only dangerous when you are asleep
+- [ ] The cell where time runs backwards
+- [ ] The prisoner who can only tell the truth
+- [ ] The prisoner who has shrunk. He left an hour ago
+- [ ] The cell with no door
+- [ ] The prisoner who asks to stay locked in
+- [ ] The prisoner who controls shadows. Keep the light off or on?
+
+Later, as a long video: one whole night, several cells.
