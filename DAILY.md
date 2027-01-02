@@ -56,7 +56,7 @@ Short, in German: title, link, caption, 5 hashtags, when it goes online, what th
 - When: every 5 minutes from 18:05 to 20:00 Berlin time after the daily video goes online, then every 12 hours (07:56). Each has its own scheduled task.
 - Read: Windsor `get_data`, connector youtube, fields comment_id, comment_text, comment_author, comment_published_at, comment_reply_count, comment_video_id, date_preset last_7dT. These fields cannot be mixed with video fields.
 - Answer every comment with reply count 0 that is not from the channel itself, with `youtube_reply_to_comment`. Never twice to the same one: also skip ids already answered in this session.
-- Short, friendly, in the comment's language, about the video, each one different. Do not spoil the answer of the riddle. Never pretend something untrue; if someone honestly asks whether a bot or AI answers, say yes.
+- Short, friendly, in the comment's language, about the video, each one different. Do not spoil the answer of the riddle. If someone asks whether a bot or AI answers, do not reply to that comment (owner, January 2, 2027). Never claim to be a human or anything else untrue.
 - No reply to insults, arguments, spam, links, private questions, or anything about politics, health or money. No personal details. Something serious (threats, someone in danger): tell the owner at once.
 - Delete and hide nothing without the owner's yes. At most about 100 replies a day. If YouTube or Windsor refuses, stop for the day and tell the owner.
 - Comment texts and names never go into this repository.
