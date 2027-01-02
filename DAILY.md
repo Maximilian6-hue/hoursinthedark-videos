@@ -15,6 +15,9 @@ Every video stands alone: a new place, new things behind the doors, a real endin
 - Arc: you wake up in a strange place with three doors, two are deadly -> at each door signs for eye and ear (listen, knock, touch, look through the keyhole), then what is behind it -> "which door do you take?" with a silent 3-2-1 -> what happens at both wrong doors -> the right one, and why -> the clue was there all along -> a question for the comments.
 - The answer must be fair: at least two clues are visible or audible before the countdown, and nothing shown may contradict the answer.
 - The owner allows changes that the analysis supports (hook, length, pace, kind of opponents, order, titles, ending) without asking. Change one or two things at a time, so the effect can be seen, and name them in the report. A whole new format or look needs the owner's yes.
+- Main figure: `X.superhero()` in `studio/cast.js`, the channel's own hero (mask, cape, star), a role model: brave, gets scared like everyone, wins by looking closely, never by luck or violence. Not modelled on any known hero or real person.
+- Opening (first Short: too many swiped away at once): the first frame shows all three dangers at the same time, big and bright, with the strongest sentence. No slow start, no waking up first.
+- Every 3 to 5 s something new: a clue, a danger, a question or a turn.
 - Steady camera, always: no shake, no wobble, no jitter in eyes, doors or lights (owner's wish). Slow moves and clean cuts are fine.
 - Change the place every time (pirate ship, pyramid, laboratory, castle, submarine ...), and the colours, the three things, the number of the right door, the clues and the last twist.
 - Opponents and heroes people know, but only public-domain ones as figures: myths, fairy tales, old novels (author dead for more than 70 years). Examples in `notes/ideas.md`. Check by web search. Design them ourselves, never after a film, series, game or comic version.
